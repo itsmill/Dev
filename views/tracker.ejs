@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Tracker</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Time Tracker</h1>
+        <button id="startBtn">Start Tracking</button>
+        <button id="endBtn" disabled>End Tracking</button>
+        <form id="timeEntryForm" action="/tracker" method="POST" style="display: none;">
+            <input type="hidden" name="startTime" id="startTime">
+            <input type="hidden" name="endTime" id="endTime">
+            <button type="submit">Save Time Entry</button>
+        </form>
+    </div>
+
+    <script>
+        const startBtn = document.getElementById('startBtn');
+        const endBtn = document.getElementById('endBtn');
+        const startTimeInput = document.getElementById('startTime');
+        const endTimeInput = document.getElementById('endTime');
+        const form = document.getElementById('timeEntryForm');
+
+        startBtn.addEventListener('click', () => {
+            const startTime = new Date();
+            startTimeInput.value = startTime.toISOString();
+            startBtn.disabled = true;
+            endBtn.disabled = false;
+        });
+
+        endBtn.addEventListener('click', () => {
+            const endTime = new Date();
+            endTimeInput.value = endTime.toISOString();
+            startBtn.disabled = false;
+            endBtn.disabled = true;
+            form.style.display = 'block';
+        });
+    </script>
+</body>
+</html>

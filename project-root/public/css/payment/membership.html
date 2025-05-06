@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Plans</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .membership-container {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            width: 750px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+        }
+        .membership-column {
+            width: 48%;
+        }
+        .membership-header {
+            font-size: 24px;
+            color: #0b0606;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .plan-option {
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            transition: background-color 0.3s;
+        }
+        .plan-option:hover {
+            background-color: #f0f0f0;
+        }
+        .plan-name {
+            font-size: 18px;
+            color: #030507;
+            margin-bottom: 10px;
+        }
+        .plan-details {
+            font-size: 14px;
+            color: #0d0707;
+        }
+        .plan-details ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin: 0;
+        }
+        .plan-details li {
+            margin-bottom: 8px;
+        }
+        .select-plan-btn {
+            display: block;
+            margin-top: 15px;
+            padding: 10px 15px;
+            color: #fff;
+            background-color: #060a0e;
+            border: none;
+            border-radius: 5px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .select-plan-btn:hover {
+            background-color: #868e97;
+        }
+    </style>
+</head>
+<body>
+    <div class="membership-container">
+        <div class="membership-column">
+            <div class="membership-header">Freelancer Plans</div>
+
+            <div class="plan-option">
+                <div class="plan-name">Freelancer Basic</div>
+                <div class="plan-details">
+                    <ul>
+                        <li>Free plan with limited features. Ideal for beginners.</li>
+                        <li>Limited to listing up to 4 skills.</li>
+                        <li>7 free Connects per month to apply for jobs.</li>
+                        <li>Standard transaction fees apply.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="plan-option">
+                <div class="plan-name">Freelancer Plus</div>
+                <div class="plan-details">
+                    <ul>
+                        <li>Rs.838/month. Enhanced features and priority support.</li>
+                        <li>Limited to listing up to 10 skills.</li>
+                        <li>20 free Connects per month to apply for jobs.</li>
+                        <li>Priority payment processing with lower transaction fees.</li>
+                        <li>Access to profile analytics (e.g., views, clicks, and application stats).</li>
+                        <li>Priority customer support with response times within 24 hours.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="membership-column">
+            <div class="membership-header">Agency Plans</div>
+
+            <div class="plan-option">
+                <div class="plan-name">Agency Basic</div>
+                <div class="plan-details">
+                    <ul>
+                        <li>Free plan for small teams with basic tools.</li>
+                        <li>Add up to 5 team members (freelancers) under the agency umbrella.</li>
+                        <li>50 Connects per month shared across the team.</li>
+                        <li>Upload up to 6 portfolio pieces showcasing team projects.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="plan-option">
+                <div class="plan-name">Agency Plus</div>
+                <div class="plan-details">Rs1677/month. Advanced tools for growing teams.</div>
+                <div class="plan-details">Ability to add up to 15 team members under the agency umbrella.</div>
+                <div class="plan-details">150 Connects per month shared across the team</div>
+                <div class="plan-details">Enhanced CRM tools, including client segmentation and communication tracking.</div>
+                <div class="plan-details">Invitations to exclusive webinars, tutorials, and networking events.</div>
+                <div class="plan-details">Upload up to 30 portfolio pieces showcasing team projects.</div>
+            </div>
+        </div>
+    </body>
+    </html>
+    
+                        

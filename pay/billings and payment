@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Billing & Payments</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 20px;
+            margin-top: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .section-title {
+            margin-top: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        a {
+            color: green;
+            text-decoration: none;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Settings</h1>
+        <h2>Billing & Payments</h2>
+
+        <section>
+            <h2>Manage Payment Methods</h2>
+            <p>You can add or remove payment methods, such as credit cards, PayPal, or bank accounts, to handle your billing and payments on our platform. Ensuring your payment methods are up-to-date will help you avoid any disruptions in service.</p>
+            <ul>
+                <li><a href="#">Add a Payment Method:</a> Set up a new payment method to use for your billing.</li>
+                <li><a href="#">Remove a Payment Method:</a> Delete an outdated or unused payment method.</li>
+                <li><a href="#">Update Payment Method:</a> Modify the details of an existing payment method, like changing the card number or expiration date.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>View Transaction History</h2>
+            <p>Keep track of all your financial transactions on the platform, including payments made and received. Your transaction history is available for review at any time and can be downloaded for your records.</p>
+            <ul>
+                <li><a href="#">Review Transactions:</a> Look through past payments, charges, and receipts.</li>
+                <li><a href="#">Download Transaction Records:</a> Export your transaction history as a PDF or CSV file for personal or business accounting purposes.</li>
+                <li><a href="#">Search Transactions:</a> Use filters to find specific transactions based on date, amount, or type.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Manage Invoices</h2>
+            <p>Access and manage your invoices with ease. This section allows you to review charges, make payments, and download copies of your invoices.</p>
+            <ul>
+                <li><a href="#">View Invoices:</a> Check your latest and past invoices.</li>
+                <li><a href="#">Download Invoices:</a> Save invoices as PDF files for your records.</li>
+                <li><a href="#">Make a Payment:</a> Pay any outstanding invoices to ensure your services continue without interruption.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Auto-Billing</h2>
+            <p>Auto-billing ensures that your payments are processed automatically on their due dates, helping you avoid late fees and service disruptions.</p>
+            <ul>
+                <li><a href="#">Enable Auto-Billing:</a> Turn on auto-billing to automate your payments.</li>
+                <li><a href="#">Disable Auto-Billing:</a> If you prefer manual payments, you can turn off auto-billing.</li>
+                <li><a href="#">Update Auto-Billing Preferences:</a> Adjust settings like the payment method used for auto-billing or the date of payment.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Billing Support</h2>
+            <p>If you encounter any issues with your billing or payments, our support team is here to help. Whether you have a question about a charge, need help with payment methods, or require assistance with your invoices, contact us for prompt support.</p>
+            <ul>
+                <li><a href="#">Contact Support:</a> Reach out to our billing support team via phone, email, or live chat.</li>
+                <li><a href="#">FAQs:</a> Browse frequently asked questions related to billing and payments to find quick answers.</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+</html>

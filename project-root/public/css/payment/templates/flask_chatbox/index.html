@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancing Chatbot</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+            text-align: center;
+        }
+        input[type="text"] {
+            padding: 10px;
+            width: 300px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #chatbox {
+            margin-top: 20px;
+            width: 400px;
+            text-align: left;
+            display: inline-block;
+        }
+        .message {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .user-message {
+            background-color: #e1f5fe;
+            text-align: right;
+        }
+        .bot-message {
+            background-color: #e0f7fa;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Freelancing Chatbot</h1>
+    <input type="text" id="userInput" placeholder="Ask something...">
+    <button onclick="sendQuery()">Submit</button>
+
+    <div id="chatbox"></div>
+
+    <script>
+        function sendQuery() {
+            var input = document.getElementById("userInput").value;
+            if (!input) return;  // Ignore empty input
+            
+            // Display the user's message
+            var userMessage = document.createElement('div');
+            userMessage.className = 'message user-message';
+            userMessage.innerText = input;
+            document.getElementById("chatbox").appendChild(userMessage);
+
+            fetch('/get_response', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({message: input})
+            })
+            .then(response => response.json())
+            .then(data => {
+                // Display the bot's response
+                var botMessage = document.createElement('div');
+                botMessage.className = 'message bot-message';
+                botMessage.innerText = data.response;
+                document.getElementById("chatbox").appendChild(botMessage);
+                document.getElementById("userInput").value = '';  // Clear input after sending
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                var botMessage = document.createElement('div');
+                botMessage.className = 'message bot-message';
+                botMessage.innerText = "An error occurred while processing your request.";
+                document.getElementById("chatbox").appendChild(botMessage);
+            });
+        }
+    </script>
+
+</body>
+</html>
